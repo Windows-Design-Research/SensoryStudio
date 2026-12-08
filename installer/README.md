@@ -1,9 +1,8 @@
 # Building installers
 
-These are local, unsigned installers, not a published release. Building them
-does not establish permission to redistribute the app, its assets, or its
-third-party components. Review [the notices](../THIRD-PARTY-NOTICES.txt)
-before distributing any binaries.
+The installers are unsigned. Building them does not itself establish permission
+to redistribute the app, its assets, or its third-party components. Review
+[the notices](../THIRD-PARTY-NOTICES.txt) before distributing any binaries.
 
 On Windows, install the .NET 10 SDK, PowerShell 7.4 or newer, Node.js, and
 [Inno Setup](https://jrsoftware.org/isinfo.php). From the repository root,

@@ -1,6 +1,8 @@
 # Build and run Sensory Studio
 
-Follow these steps to run **Zen Garden** and **Power Orb** on your Windows PC. You don't need Visual Studio or prior experience with the app.
+This guide covers building **Zen Garden** and **Power Orb** from source. For
+ready-to-install downloads, see [Get started](../README.md#get-started).
+You don't need Visual Studio or prior experience with the app to build it.
 
 ## 1. Install the build tools
 
@@ -98,10 +100,9 @@ Choose **Zen Garden** or **Power Orb** from the home screen.
 
 In Power Orb, select **Pop out mode** <img src="pop-out-icon.png" alt="Pop out mode icon" width="20" height="20"> to keep the orb in a separate transparent window for digital fidgeting during meetings or other focused tasks.
 
-Keep the executable in its output folder - the app needs the files beside it. There's no separate installer to run.
+Keep the executable in its output folder - the app needs the files beside it.
 
-Developers can optionally [build local installers](../installer/README.md).
-These installers are unsigned and are not published or cleared for distribution.
+Developers can optionally [build installers](../installer/README.md).
 
 ## Troubleshooting
 

@@ -32,16 +32,18 @@ Haptic feedback also requires a compatible Windows version. Without haptic hardw
 
 ## Get started
 
-There is currently no published, ready-to-install app in this repository.
+1. In Windows, check **Settings > System > About > System type**.
+2. Download the installer for your PC:
+   - [x64 installer](https://github.com/Windows-Design-Research/SensoryStudio/raw/refs/heads/main/installer/downloads/SensoryStudio-Setup-x64.exe) for Intel or AMD PCs.
+   - [ARM64 installer](https://github.com/Windows-Design-Research/SensoryStudio/raw/refs/heads/main/installer/downloads/SensoryStudio-Setup-ARM64.exe) for ARM-based PCs, such as Snapdragon.
+3. Open the downloaded file and follow the setup prompts. Then open **Sensory Studio** from the Start menu.
 
-For local testing, this working copy has installers in `installer\downloads`:
-choose **SensoryStudio-Setup-x64.exe** for an Intel or AMD PC, or
-**SensoryStudio-Setup-ARM64.exe** for an ARM-based PC. Double-click the
-matching file and follow the setup prompts. Open **Sensory Studio** from the
-Start menu when installation finishes. The installers are unsigned, so Windows
-may show a SmartScreen warning; their redistribution has not been cleared.
+The installers are unsigned, so Windows may show a SmartScreen warning. The x64
+installer has been tested for installation and removal, but the app was not
+launched. The ARM64 installer has not yet been tested on an ARM64 PC.
 Zen Garden also requires the separately installed
-[WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+[WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/);
+the installers do not install it.
 
 Alternatively, follow the **[setup guide](docs/SetupGuide.md)** to download the project, build it for your PC, and find the app to open. The guide also includes troubleshooting for common setup issues.
 
