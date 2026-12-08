@@ -32,11 +32,22 @@ Haptic feedback also requires a compatible Windows version. Without haptic hardw
 
 ## Get started
 
-This repository contains source code, not a ready-to-install app.
+There is currently no published, ready-to-install app in this repository.
 
-Follow the **[setup guide](docs/SetupGuide.md)** to download the project, build it for your PC, and find the app to open. The guide also includes troubleshooting for common setup issues.
+For local testing, this working copy has installers in `installer\downloads`:
+choose **SensoryStudio-Setup-x64.exe** for an Intel or AMD PC, or
+**SensoryStudio-Setup-ARM64.exe** for an ARM-based PC. Double-click the
+matching file and follow the setup prompts. Open **Sensory Studio** from the
+Start menu when installation finishes. The installers are unsigned, so Windows
+may show a SmartScreen warning; their redistribution has not been cleared.
+Zen Garden also requires the separately installed
+[WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+
+Alternatively, follow the **[setup guide](docs/SetupGuide.md)** to download the project, build it for your PC, and find the app to open. The guide also includes troubleshooting for common setup issues.
 
 The setup steps restore packages from NuGet.org's official v2 HTTPS endpoint, then build with `--no-restore`, avoiding the v3 connection failure reported on some networks. TLS verification stays enabled; see the guide's [package vulnerability checks](docs/SetupGuide.md#package-vulnerability-checks) for the auditing caveat.
+
+Developers can also [build local x64 and ARM64 installers](installer/README.md).
 
 ## About this sample
 

@@ -100,6 +100,9 @@ In Power Orb, select **Pop out mode** <img src="pop-out-icon.png" alt="Pop out m
 
 Keep the executable in its output folder - the app needs the files beside it. There's no separate installer to run.
 
+Developers can optionally [build local installers](../installer/README.md).
+These installers are unsigned and are not published or cleared for distribution.
+
 ## Troubleshooting
 
 ### "dotnet" is not recognized
